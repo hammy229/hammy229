@@ -16,22 +16,6 @@ CS + Linguistics at UT Austin.
 - ACL 2026: [LLM faithfulness under counterfactual medical evidence](https://arxiv.org/abs/2601.11886) (lab contributor).
 - [The Loss in AI Translation](https://doi.org/10.58445/rars.1453): independent NLP research (first author).
 
-## Technical Skills
-
-| | |
-|---|---|
-| **Languages** | Python, C, C++, Java, TypeScript, JavaScript, Go, Rust, SQL, Bash |
-| **Systems & Performance** | Multithreading, SIMD, Quantization, WebAssembly, CMake, GoogleTest, AddressSanitizer |
-| **Cloud & MLOps** | AWS (Bedrock, SageMaker, Lambda, S3), GCP, Azure, Docker, GitHub Actions, W&B |
-| **Deep Learning** | PyTorch, TensorFlow/Keras, JAX, Hugging Face, Transformers, CNNs, RNNs |
-| **LLMs & Agents** | GRPO, LoRA, vLLM, RAG, FAISS, LLM agents, MCP, Claude API, OpenAI API |
-| **Speech & NLP** | wav2vec2, HuBERT, Machine translation |
-| **ML & Statistics** | scikit-learn, Survival analysis, Random forests, XGBoost, LightGBM |
-| **Data** | pandas, NumPy, Polars, Spark |
-| **Web & Backend** | Next.js, React, Node.js, Express, FastAPI, REST APIs, GraphQL, WebSockets, OpenAPI, OAuth 2.1, PostgreSQL, MongoDB, Redis, Tailwind CSS |
-| **Mobile** | React Native, Android, iOS |
-| **Tools & HPC** | TACC (Lonestar6, Vista), SLURM, Ray, Linux, Git |
-
 ## Projects
 
 Every project below has the same README layout: results with evidence, why it matters, how it works, how to run it, and its limits.
@@ -66,3 +50,19 @@ My nine-model comparison from SMU research on spotting low socioeconomic status 
 - LinkedIn: [linkedin.com/in/arhamdoshi](https://linkedin.com/in/arhamdoshi)
 - GitHub: [github.com/hammy229](https://github.com/hammy229)
 - Google Scholar: [scholar.google.com/citations?user=gzShr0gAAAAJ](https://scholar.google.com/citations?user=gzShr0gAAAAJ&hl=en)
+
+## Technical Skills
+
+| | |
+|---|---|
+| **Languages** | Python, C, C++, Java, TypeScript, JavaScript, Go, Rust, SQL, Bash |
+| **Systems & Performance** | Multithreading, SIMD, Quantization, WebAssembly, CMake, GoogleTest, AddressSanitizer |
+| **Cloud & MLOps** | AWS (Bedrock, SageMaker, Lambda, S3), GCP, Azure, Docker, GitHub Actions, W&B |
+| **Deep Learning** | PyTorch, TensorFlow/Keras, JAX, Hugging Face, Transformers, CNNs, RNNs |
+| **LLMs & Agents** | GRPO, LoRA, vLLM, RAG, FAISS, LLM agents, MCP, Claude API, OpenAI API |
+| **Speech & NLP** | wav2vec2, HuBERT, Machine translation |
+| **ML & Statistics** | scikit-learn, Survival analysis, Random forests, XGBoost, LightGBM |
+| **Data** | pandas, NumPy, Polars, Spark |
+| **Web & Backend** | Next.js, React, Node.js, Express, FastAPI, REST APIs, GraphQL, WebSockets, OpenAPI, OAuth 2.1, PostgreSQL, MongoDB, Redis, Tailwind CSS |
+| **Mobile** | React Native, Android, iOS |
+| **Tools & HPC** | TACC (Lonestar6, Vista), SLURM, Ray, Linux, Git |
