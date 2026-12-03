@@ -36,41 +36,12 @@ CS + Linguistics at UT Austin.
 
 Every project below has the same README layout: results with evidence, why it matters, how it works, how to run it, and its limits.
 
-### [Hedge](https://github.com/hammy229/hedge) (in progress)
-
-A Jira triage agent that only acts when it can prove it stays inside the error rate you set, and asks a person about everything else. Built on Atlassian Forge for Codegeist 2026. Built and tested on 2.7 million public Jira issues: at a 3% budget it clears 79.6% of later test tickets from duplicate review, and 1.8% of those clears are really duplicates. It ships as a Jira issue panel, an admin error-budget dial, a Rovo agent and an MCP tool.
-
-[Live demo](https://hedge-delta.vercel.app) · [Repository](https://github.com/hammy229/hedge) · [Results](https://github.com/hammy229/hedge/blob/main/docs/results.md)
-
-### [Ember](https://github.com/hammy229/ember)
-
-An LLM engine written from scratch in C++20 with no ML framework, running natively and in the browser through WebAssembly. It runs Qwen3 0.6B with the same next token as Hugging Face at every position tested, its own tokenizers, a KV cache, multithreading, and 8-bit weights at 46% of llama.cpp's speed on the same CPU. It also trains small transformers with its own autograd, checked against finite differences, and flags the tokens where the model is unsure so a router can hand off to a bigger model.
-
-[Live demo](https://ember-rosy-three.vercel.app) · [Repository](https://github.com/hammy229/ember) · [Against llama.cpp](https://github.com/hammy229/ember/blob/main/docs/results/llamacpp-qwen3-0.6b.md) · [8-bit report](https://github.com/hammy229/ember/blob/main/docs/results/quant-qwen3-0.6b.md)
-
-### [MedData Escrow](https://github.com/hammy229/meddata-escrow)
-
-AI procurement and escrow marketplace for medical research data. An agent matches a study to a dataset and checks a sample, and PayPal holds payment until the data passes. Retrieval MRR 0.846 on a held-out set, and a hostile-model red team blocked 26 of 26 attacks. Synthetic data only.
-
-[Demo video](https://www.youtube.com/watch?v=RWKwjd5Zat0) · [Live demo](https://meddata-escrow.onrender.com/demo) · [Repository](https://github.com/hammy229/meddata-escrow)
-
-### [Tink](https://github.com/hammy229/tink)
-
-Learns the few sounds a nonspeaking person can make (a hum, a click, a sigh) and speaks what each one means, in their own banked voice. voc2vec embeddings in the browser with a Bayesian model that asks instead of guessing, evaluated on 7,077 real sounds from minimally speaking people and on dysarthric speech, plus a measured test of when the in-browser model should hand a sound to a bigger one.
-
-[Live demo](https://tink-quen.vercel.app/#demo) · [Repository](https://github.com/hammy229/tink)
-
-### [Caddie Coach](https://github.com/hammy229/caddie-coach)
-
-A voice golf caddie and swing coach for Alexa+, built for the Amazon "Build, Ship, Shape" Hackathon 2026. Models your real distances, misses, and swing faults, then picks clubs and aim points. A self-hosted MCP server with 10 tools, 145 tests, and a one-command AWS Lambda deploy.
-
-[Repository](https://github.com/hammy229/caddie-coach)
-
-### [Jain Enlightened](https://github.com/hammy229/jain-enlightened)
-
-A multilingual learning platform for Jain philosophy, live in Gujarati, Hindi, and English: a Laravel website, JSON API, and admin panel, plus a React Native app.
-
-[Live site](http://www.jainenlightened.org/) · [Repository](https://github.com/hammy229/jain-enlightened)
+- **[Hedge](https://github.com/hammy229/hedge)** (in progress): a Jira triage agent that only acts inside the error rate you set and asks a person about the rest. [demo](https://hedge-delta.vercel.app) · [repo](https://github.com/hammy229/hedge) · [results](https://github.com/hammy229/hedge/blob/main/docs/results.md)
+- **[Ember](https://github.com/hammy229/ember)**: an LLM engine written from scratch in C++20, running natively and in the browser through WebAssembly. [demo](https://ember-rosy-three.vercel.app) · [repo](https://github.com/hammy229/ember) · [vs llama.cpp](https://github.com/hammy229/ember/blob/main/docs/results/llamacpp-qwen3-0.6b.md) · [8-bit report](https://github.com/hammy229/ember/blob/main/docs/results/quant-qwen3-0.6b.md)
+- **[MedData Escrow](https://github.com/hammy229/meddata-escrow)**: an AI procurement and escrow marketplace for medical research data, with PayPal holding payment until the data passes. [video](https://www.youtube.com/watch?v=RWKwjd5Zat0) · [demo](https://meddata-escrow.onrender.com/demo) · [repo](https://github.com/hammy229/meddata-escrow)
+- **[Tink](https://github.com/hammy229/tink)**: learns the few sounds a nonspeaking person can make and speaks what each one means in their own voice. [demo](https://tink-quen.vercel.app/#demo) · [repo](https://github.com/hammy229/tink)
+- **[Caddie Coach](https://github.com/hammy229/caddie-coach)**: a voice golf caddie and swing coach for Alexa+, built on a self-hosted MCP server. [repo](https://github.com/hammy229/caddie-coach)
+- **[Jain Enlightened](https://github.com/hammy229/jain-enlightened)**: a learning platform for Jain philosophy in Gujarati, Hindi, and English, on web and mobile. [site](http://www.jainenlightened.org/) · [repo](https://github.com/hammy229/jain-enlightened)
 
 ## Research code
 
