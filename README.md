@@ -9,7 +9,7 @@ CS + Linguistics @ UT Austin. I build ML for speech and health, and the systems 
 ## Now
 
 - **AI Engineering Intern** @ [s9m Labs](https://s9mlabs.com) (Antler Residency)<br><sub>bio-inspired foundation models for on-device AI</sub>
-- **ML Research** @ [Wang Lab](https://slhs.utexas.edu/research/wang-lab/people), Dell Medical School<br><sub>ALS survival prediction</sub>
+- **ML Research** @ [Speech Disorders & Technology Lab (SDTL)](https://slhs.utexas.edu/research/wang-lab/people), Dell Medical School<br><sub>ALS survival prediction</sub>
 
 ## Before
 
