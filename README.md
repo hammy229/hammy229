@@ -69,21 +69,3 @@ A learning platform for Jain philosophy in Gujarati, Hindi, and English, on web 
 
 ### Research Archive 2024 · first author
 [The Loss in AI Translation](https://doi.org/10.58445/rars.1453): Hindi to English translation with an LSTM and a Transformer built from scratch in PyTorch · [code](https://github.com/hammy229/Loss-in-AI-Translation---Ind-Research)
-
-<br>
-
-## Skills
-
-| | |
-|---|---|
-| **Languages** | Python, C, C++, Java, TypeScript, JavaScript, Go, Rust, SQL, Bash |
-| **Systems & Performance** | Multithreading, SIMD, Quantization, WebAssembly, CMake, GoogleTest, AddressSanitizer |
-| **Cloud & MLOps** | AWS (Bedrock, SageMaker, Lambda, S3), GCP, Azure, Docker, GitHub Actions, W&B |
-| **Deep Learning** | PyTorch, TensorFlow/Keras, JAX, Hugging Face, Transformers, CNNs, RNNs |
-| **LLMs & Agents** | GRPO, LoRA, vLLM, RAG, FAISS, LLM agents, MCP, Claude API, OpenAI API |
-| **Speech & NLP** | wav2vec2, HuBERT, Machine translation |
-| **ML & Statistics** | scikit-learn, Survival analysis, Random forests, XGBoost, LightGBM |
-| **Data** | pandas, NumPy, Polars, Spark |
-| **Web & Backend** | Next.js, React, Node.js, Express, FastAPI, REST APIs, GraphQL, WebSockets, OpenAPI, OAuth 2.1, PostgreSQL, MongoDB, Redis, Tailwind CSS |
-| **Mobile** | React Native, Android, iOS |
-| **Tools & HPC** | TACC (Lonestar6, Vista), SLURM, Ray, Linux, Git |
