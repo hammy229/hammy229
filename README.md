@@ -16,11 +16,13 @@ CS + Linguistics @ UT Austin. I build ML for speech and health, and the systems 
 
 ## Before
 
-- **ML Intern** @ [ANI.ML Health](https://www.animl.health)<br>CT radiomics and oral-tumor detection for veterinary oncology
+- **AI Native Software Engineering Intern** @ [Actionstep](https://www.actionstep.com), AI Labs<br>AI-native software engineering for a legal practice management platform
 
 - **Research** @ [Wenqi Lab](https://qbrc.swmed.edu/labs/shilab/), UT Southwestern<br>LLM-as-RNN, clinical AI
 
 - **Research** @ [UT Discourse Lab](https://jessyli.com/)<br>LLM behavior
+
+- **ML Intern** @ [ANI.ML Health](https://www.animl.health)<br>CT radiomics and oral-tumor detection for veterinary oncology
 
 - **Research** @ SMU CS<br>socioeconomic status from Reddit narratives
 
