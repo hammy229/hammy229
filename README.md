@@ -37,27 +37,27 @@ Every repo has the same README: results with evidence, why it matters, how it wo
 ### [Hedge](https://github.com/hammy229/hedge) · in progress
 A Jira triage agent that only acts inside the error rate you set, and asks a person about the rest.<br>
 [demo](https://hedge-delta.vercel.app) · [repo](https://github.com/hammy229/hedge) · [results](https://github.com/hammy229/hedge/blob/main/docs/results.md)
-<br><a href="https://github.com/hammy229/hedge"><img src="assets/hedge.jpg" width="360" alt="Hedge screenshot"></a>
+<br><a href="https://github.com/hammy229/hedge"><img src="assets/hedge.jpg" width="280" alt="Hedge screenshot"></a>
 
 ### [Ember](https://github.com/hammy229/ember)
 An LLM engine written from scratch in C++20, running natively and in the browser through WebAssembly.<br>
 [demo](https://ember-rosy-three.vercel.app) · [repo](https://github.com/hammy229/ember) · [vs llama.cpp](https://github.com/hammy229/ember/blob/main/docs/results/llamacpp-qwen3-0.6b.md) · [8-bit report](https://github.com/hammy229/ember/blob/main/docs/results/quant-qwen3-0.6b.md)
-<br><a href="https://github.com/hammy229/ember"><img src="assets/ember.jpg" width="360" alt="Ember screenshot"></a>
+<br><a href="https://github.com/hammy229/ember"><img src="assets/ember.jpg" width="280" alt="Ember screenshot"></a>
 
 ### [MedData Escrow](https://github.com/hammy229/meddata-escrow)
 An AI procurement and escrow marketplace for medical research data, where PayPal holds payment until the data passes.<br>
 [video](https://www.youtube.com/watch?v=RWKwjd5Zat0) · [demo](https://meddata-escrow.onrender.com/demo) · [repo](https://github.com/hammy229/meddata-escrow)
-<br><a href="https://github.com/hammy229/meddata-escrow"><img src="assets/meddata-escrow.jpg" width="360" alt="MedData Escrow screenshot"></a>
+<br><a href="https://github.com/hammy229/meddata-escrow"><img src="assets/meddata-escrow.jpg" width="280" alt="MedData Escrow screenshot"></a>
 
 ### [Tink](https://github.com/hammy229/tink)
 Learns the few sounds a nonspeaking person can make, and speaks what each one means in their own voice.<br>
 [demo](https://tink-quen.vercel.app/#demo) · [repo](https://github.com/hammy229/tink)
-<br><a href="https://github.com/hammy229/tink"><img src="assets/tink.jpg" width="360" alt="Tink screenshot"></a>
+<br><a href="https://github.com/hammy229/tink"><img src="assets/tink.jpg" width="280" alt="Tink screenshot"></a>
 
 ### [Jain Enlightened](https://github.com/hammy229/jain-enlightened)
 A learning platform for Jain philosophy in Gujarati, Hindi, and English, on web and mobile.<br>
 [site](http://www.jainenlightened.org/) · [repo](https://github.com/hammy229/jain-enlightened)
-<br><a href="https://github.com/hammy229/jain-enlightened"><img src="assets/jain-enlightened.jpg" width="360" alt="Jain Enlightened screenshot"></a>
+<br><a href="https://github.com/hammy229/jain-enlightened"><img src="assets/jain-enlightened.jpg" width="280" alt="Jain Enlightened screenshot"></a>
 
 <br>
 
