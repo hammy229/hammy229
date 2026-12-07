@@ -35,7 +35,7 @@ CS + Linguistics @ UT Austin. I build ML for speech and health, and the systems 
 Every repo has the same README: results with evidence, why it matters, how it works, how to run it, and its limits.
 
 ### [Hedge](https://github.com/hammy229/hedge) · in progress
-A Jira triage agent that only acts inside the error rate you set, and asks a person about the rest.<br>
+**Built for the Atlassian Codegeist 2026 hackathon.** A Jira triage agent that only acts inside the error rate you set, and asks a person about the rest.<br>
 [watch demo](https://hedge-delta.vercel.app/#demo) · [site](https://hedge-delta.vercel.app) · [repo](https://github.com/hammy229/hedge) · [results](https://github.com/hammy229/hedge/blob/main/docs/results.md)
 <br><a href="https://github.com/hammy229/hedge"><img src="assets/hedge.jpg" width="280" alt="Hedge screenshot"></a>
 
@@ -45,12 +45,12 @@ An LLM engine written from scratch in C++20, running natively and in the browser
 <br><a href="https://github.com/hammy229/ember"><img src="assets/ember.jpg" width="280" alt="Ember screenshot"></a>
 
 ### [MedData Escrow](https://github.com/hammy229/meddata-escrow)
-An AI procurement and escrow marketplace for medical research data, where PayPal holds payment until the data passes.<br>
+**Built for the PayPal AI Hackathon 2026.** An AI procurement and escrow marketplace for medical research data, where PayPal holds payment until the data passes.<br>
 [video](https://www.youtube.com/watch?v=RWKwjd5Zat0) · [demo](https://meddata-escrow.onrender.com/demo) · [repo](https://github.com/hammy229/meddata-escrow)
 <br><a href="https://github.com/hammy229/meddata-escrow"><img src="assets/meddata-escrow.jpg" width="280" alt="MedData Escrow screenshot"></a>
 
 ### [Tink](https://github.com/hammy229/tink)
-Learns the few sounds a nonspeaking person can make, and speaks what each one means in their own voice.<br>
+**Built for the HackTX 2026 hackathon.** Learns the few sounds a nonspeaking person can make, and speaks what each one means in their own voice.<br>
 [watch demo](https://tink-quen.vercel.app/#watch) · [try it](https://tink-quen.vercel.app/#demo) · [repo](https://github.com/hammy229/tink)
 <br><a href="https://github.com/hammy229/tink"><img src="assets/tink.jpg" width="280" alt="Tink screenshot"></a>
 
